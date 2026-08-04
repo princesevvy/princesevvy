@@ -7,9 +7,6 @@
 <img src="https://github.com/princesevvy/princesevvy/blob/main/zuochangjingbanner.png">
 
 
-<p> <a href="https://princesevvy.straw.page/"> sev info </a>‎ ‎  <a href="https://prongslethp.straw.page/"> haddy info </a> </p>
-
-
 <img width="300" src="https://github.com/princesevvy/princesevvy/blob/main/Screenshot%202026-05-08%20121805.png">
 <p> hai ed i love u soooo much </p>
 
