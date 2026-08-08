@@ -14,9 +14,6 @@
   </tr>
 </table>
 
-<p> <a href="https://princesevvy.straw.page/"> sev info </a> ~ <a href="https://prongslethp.straw.page/"> harry info </a>
-<p> <a href="https://pronouns.cc/@princesevvy"> prncc </a> </p>
-
 <details>
   <summary> lily!! </summary>
     <img width="250" src="https://github.com/princesevvy/princesevvy/blob/main/Screenshot%202026-05-08%20121805.png">
